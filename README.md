@@ -18,7 +18,7 @@ I'm hands-on too. I'm a certified electrician, I do my own wiring, and my wiring
 
 ## Things I've built
 
-| | |
+| Project | What it does |
 | :-- | :-- |
 | **[Project File Tracker](https://github.com/PrajwalShingadi/Engineering_Project_FileExplorer)** | Your engineering project as a map. Free for Windows. **[Download](https://github.com/PrajwalShingadi/Engineering_Project_FileExplorer/releases/latest)** |
 | **[Air Quality Monitor](https://github.com/PrajwalShingadi/air-quality-monitor)** | Solar-powered. Built to forecast my campus air 6 hours ahead. |
