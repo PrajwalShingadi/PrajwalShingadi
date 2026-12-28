@@ -4,7 +4,7 @@
 
 Automation engineer at ABB · Certified electrician · 3D artist · Bengaluru, India
 
-[![X](https://img.shields.io/badge/Prajwal__Shingad-1f2a37?style=flat-square&logo=x&logoColor=white)](https://x.com/Prajwal_Shingad) [![Project File Tracker](https://img.shields.io/github/v/release/PrajwalShingadi/Engineering_Project_FileExplorer?style=flat-square&label=Project%20File%20Tracker&labelColor=1f2a37&color=E87D0D)](https://github.com/PrajwalShingadi/Engineering_Project_FileExplorer/releases/latest)
+[![X](https://img.shields.io/badge/Prajwal__Shingad-1f2a37?style=flat-square&logo=x&logoColor=white)](https://x.com/Prajwal_Shingad) [![Project File Tracker](https://img.shields.io/badge/Project%20File%20Tracker-Download-E87D0D?style=flat-square&labelColor=1f2a37)](https://github.com/PrajwalShingadi/Engineering_Project_FileExplorer/releases/latest)
 
 ## Who I am
 
@@ -45,7 +45,7 @@ I also work on power plants and water treatment plants.
 ## 3D and simulation
 
 - **Modelling and sculpting:** machines, environments and characters
-- **Texturing:** Substance materials, from clean steel to worn paint
+- **Texturing:** Substance 3D Painter, Designer and Sampler
 - **Simulation:** cloth, wind and dust
 - **Animation:** characters, machines and mechanisms
 - **Real time:** Unreal Engine, Unity and Three.js, with shaders that run on the graphics card
